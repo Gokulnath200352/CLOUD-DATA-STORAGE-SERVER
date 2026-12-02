@@ -1,7 +1,5 @@
 # CLOUD-DATA-STORAGE-SERVER
 
-### NAME: Athif
-### REG NO: 212225040239
 
 ## Aim
 
